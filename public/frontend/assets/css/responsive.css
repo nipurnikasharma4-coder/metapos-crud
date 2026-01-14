@@ -1,0 +1,236 @@
+@media (max-width:576px) {
+
+
+    h1 {
+        font-size: 50px;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+
+    h3 {
+        font-size: 28px;
+    }
+
+    .social-contacts {
+        background-color: #1076bc;
+        color: #fff;
+        padding: .45rem;
+        font-size: 14px;
+        width: 100%;
+
+    }
+
+    .social-contacts i {
+        padding-top: 4px;
+    }
+
+    .vertical-line {
+        border-left: 3px solid #f68423;
+        height: auto;
+        /* height: 15px; */
+        padding-left: 10px;
+    }
+
+    .navbar-brand img {
+        height: 55px;
+    }
+
+    .banner-text {
+        height: 540px;
+    }
+
+    .button-container {
+        position: absolute;
+        left: 20%rem;
+        top: 35rem;
+        width: 100%;
+
+    }
+
+    .banner-info {
+        display: grid;
+        gap: 25px;
+        text-align: center;
+
+    }
+
+    .bg-button-carousel {
+        height: 100px;
+        width: 100%;
+        background-color: #f68423;
+        position: relative;
+    }
+
+    .carousel-control-prev {
+        top: 1.6rem;
+        left: 35%;
+        font-size: 14px !important;
+    }
+
+    .carousel-control-next {
+        top: -1.2rem;
+        left: 56%;
+        font-size: 14px !important;
+    }
+
+    .banner-text1 {
+        height: 0px !important;
+    }
+
+    .carousel-img-1,
+    .carousel-img-2 {
+        height: 0 !important;
+    }
+
+    .feature-box {
+        text-align: center;
+        align-items: center;
+    }
+
+    .icon-left {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    .app-cost {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .app-cost-btn {
+        padding-top: 15px;
+    }
+
+    .category {
+        border: 0;
+    }
+
+    .whatsapp-icon {
+        top: 41.5rem;
+        right: 25px;
+    }
+
+    .imgs {
+        height: 150px;
+        width: 100%;
+        opacity: 0.75;
+
+    }
+
+    .img-container {
+        height: 150px;
+        width: 100%;
+        overflow: hidden;
+        cursor: pointer;
+        transition: 0.7s ease all;
+        padding-top: 30px;
+    }
+
+    .active {
+        height: 380px;
+        transition: 0.7s ease all;
+    }
+
+    .active>img {
+        width: 100%;
+        height: 360px;
+        opacity: 1;
+    }
+
+    .active>.img-container-count {
+        display: none;
+    }
+
+    .img-container-count {
+        font-size: 60px;
+        position: relative;
+        top: -8rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #1077bcbe;
+        font-weight: 700;
+        text-shadow: 2px 2pxm 4px #0c0b0b44;
+    }
+
+    .img-container-count .card {
+        background-color: #1076bc;
+        color: #fff;
+        padding: 1.5rem;
+        position: relative;
+        top: -9.5rem;
+    }
+
+    #products {
+        display: none;
+    }
+
+    .items {
+        margin-top: 30px !important;
+    }
+
+    .flow-div {
+        border-top: 1px solid #f685235e;
+    }
+
+    .marque-element {
+        height: 150px;
+        width: 150px;
+        border: 1px solid #1077bc18;
+        border-top: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .my-blog {
+        text-align: center;
+    }
+
+    .clients-text-center {
+        text-align: center;
+    }
+
+
+    .footer-gap {
+        padding-top: 30px;
+    }
+
+    .footer-img-center {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #footer {
+        background-color: #1076bc;
+        background: #1076bc;
+        background-size: auto;
+        padding-top: 2rem;
+        color: #fff;
+    }
+
+    .footer-gaps {
+        padding-top: 10px;
+    }
+
+
+    .contact-footer {
+        margin-top: 0px;
+        padding-top: 0px;
+    }
+
+    .footer-botm p, a{
+        color: #fff !important;
+    }
+
+    .app-costs{
+        top: 0;
+    }
+
+}
